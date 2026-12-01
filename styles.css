@@ -72,3 +72,8 @@ input[aria-invalid=true],select[aria-invalid=true]{border-color:#B3263E}
 .general{margin:1.4rem 0 0;background:var(--powder);text-align:center}
 .general p{margin:.6rem 0}
 .general .nota{background:var(--warm);border-radius:16px;padding:.9rem 1rem;margin-top:1rem}
+/* Contorno que gira lentamente en "Información general" */
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+.general{margin:0 0 1.4rem;border:3px solid transparent;background:linear-gradient(var(--powder),var(--powder)) padding-box,conic-gradient(from var(--ang),var(--deep),var(--powder),var(--palo),var(--lav),var(--deep)) border-box;animation:giro 8s linear infinite}
+@keyframes giro{to{--ang:360deg}}
+@media(prefers-reduced-motion:reduce){.general{animation:none}}
