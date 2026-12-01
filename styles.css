@@ -78,3 +78,7 @@ input[aria-invalid=true],select[aria-invalid=true]{border-color:#B3263E}
 @keyframes giro{to{--ang:360deg}}
 @media(prefers-reduced-motion:reduce){.general{animation:none}}
 .lead{margin:0 0 1rem}
+.brand{display:inline-block;font-size:clamp(1.9rem,8.5vw,3.2rem);line-height:1.15}
+.top{padding:1.6rem 1rem .4rem}
+.hero{padding-top:1.4rem}
+.intro{text-align:center;color:var(--gray);font-size:1.1rem;margin:0 0 .4rem}
